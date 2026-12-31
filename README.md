@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1519299606.svg)](https://doi.org/10.5281/zenodo.25830246)
+
 # Advanced RAG Pipeline with Streaming Ingestion
 
 This project implements a high-performance, database-driven RAG pipeline. It's designed for ingesting large quantities of documents, processing them in a memory-efficient streaming fashion, and querying them with an optimized hybrid search.
